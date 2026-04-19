@@ -1,0 +1,6 @@
+{
+  "name": "Glassmorphic Study Timer",
+  "description": "A mobile-first Pomodoro study and break timer with glassmorphism design, SVG progress bar, and notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
